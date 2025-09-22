@@ -2,7 +2,7 @@
 
 **`Engenheiro de Software`**
 
-Me chamo Túlio Augusto Celeri, tenho 21 anos e sou natural de Brasília. Atualmente, estou cursando Engenharia de Software na UNB - Universidade de Brasília.
+Me chamo Túlio Augusto Celeri e sou natural de Brasília. Atualmente, estou cursando Engenharia de Software na UNB - Universidade de Brasília.
 
 <p align="left">
     <a href="https://github.com/TulioCeleri?tab=followers">
