@@ -1411,7 +1411,7 @@ async function main() {
 
   let totalFiles = 0;
 
-  for (const [themeName, theme] of Object.entries(THEMES)) {
+  for (const [themeName, theme] of [["dark", THEMES.dark]]) {
     const outDir = path.join(ASSETS_DIR, themeName);
     fs.mkdirSync(outDir, { recursive: true });
 
@@ -1464,7 +1464,7 @@ async function main() {
     write("footer.svg", renderFooter(theme));
   }
 
-  console.log(`Generated ${totalFiles} SVG assets across assets/dark and assets/light.`);
+  console.log(`Generated ${totalFiles} dark SVG assets in assets/dark.`);
 }
 
 main().catch((err) => {
