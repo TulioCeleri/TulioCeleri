@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-label="Stack Tecnológica de Túlio Celeri">
+  
+    <g transform="translate(0, 0)">
+      <rect x="0.75" y="0.75" width="590.5" height="153.5" rx="15" fill="#10192D" stroke="#1E3050" stroke-width="1.2"/>
+      <rect x="24" y="21" width="24" height="22" rx="6" fill="rgba(245,158,11,0.14)" stroke="rgba(251,191,36,0.36)" stroke-width="1"/>
+      <text x="36" y="35.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">01</text>
+      <text x="58" y="36" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">IA &amp; ENGENHARIA DE DADOS</text>
+      <line x1="24" y1="51" x2="568" y2="51" stroke="#1E3050" stroke-width="1" opacity="0.65"/>
+      
+        <g transform="translate(24, 62)">
+          <rect width="83" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Python</text>
+        </g>
+        <g transform="translate(117, 62)">
+          <rect width="130" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Google Gemini</text>
+        </g>
+        <g transform="translate(257, 62)">
+          <rect width="146" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">LLMs &amp; Agentes</text>
+        </g>
+        <g transform="translate(24, 100)">
+          <rect width="160" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">RAG &amp; Embeddings</text>
+        </g>
+        <g transform="translate(194, 100)">
+          <rect width="80" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Ollama</text>
+        </g>
+        <g transform="translate(284, 100)">
+          <rect width="83" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Pandas</text>
+        </g>
+        <g transform="translate(377, 100)">
+          <rect width="91" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Jupyter</text>
+        </g>
+    </g>
+    <g transform="translate(608, 0)">
+      <rect x="0.75" y="0.75" width="590.5" height="153.5" rx="15" fill="#10192D" stroke="#1E3050" stroke-width="1.2"/>
+      <rect x="24" y="21" width="24" height="22" rx="6" fill="rgba(59,130,246,0.14)" stroke="rgba(96,165,250,0.34)" stroke-width="1"/>
+      <text x="36" y="35.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#60A5FA">02</text>
+      <text x="58" y="36" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">FRONTEND &amp; INTERFACES</text>
+      <line x1="24" y1="51" x2="568" y2="51" stroke="#1E3050" stroke-width="1" opacity="0.65"/>
+      
+        <g transform="translate(24, 62)">
+          <rect width="112" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">TypeScript</text>
+        </g>
+        <g transform="translate(146, 62)">
+          <rect width="112" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">JavaScript</text>
+        </g>
+        <g transform="translate(268, 62)">
+          <rect width="75" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">React</text>
+        </g>
+        <g transform="translate(353, 62)">
+          <rect width="88" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Next.js</text>
+        </g>
+        <g transform="translate(24, 100)">
+          <rect width="125" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Tailwind CSS</text>
+        </g>
+        <g transform="translate(159, 100)">
+          <rect width="82" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">HTML5</text>
+        </g>
+        <g transform="translate(251, 100)">
+          <rect width="70" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">CSS3</text>
+        </g>
+    </g>
+    <g transform="translate(0, 171)">
+      <rect x="0.75" y="0.75" width="590.5" height="153.5" rx="15" fill="#10192D" stroke="#1E3050" stroke-width="1.2"/>
+      <rect x="24" y="21" width="24" height="22" rx="6" fill="rgba(59,130,246,0.14)" stroke="rgba(96,165,250,0.34)" stroke-width="1"/>
+      <text x="36" y="35.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#60A5FA">03</text>
+      <text x="58" y="36" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">BACKEND &amp; SISTEMAS</text>
+      <line x1="24" y1="51" x2="568" y2="51" stroke="#1E3050" stroke-width="1" opacity="0.65"/>
+      
+        <g transform="translate(24, 62)">
+          <rect width="91" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">FastAPI</text>
+        </g>
+        <g transform="translate(125, 62)">
+          <rect width="72" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Flask</text>
+        </g>
+        <g transform="translate(207, 62)">
+          <rect width="63" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">SQL</text>
+        </g>
+        <g transform="translate(280, 62)">
+          <rect width="44" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">C</text>
+        </g>
+        <g transform="translate(334, 62)">
+          <rect width="108" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">APIs REST</text>
+        </g>
+        <g transform="translate(24, 100)">
+          <rect width="127" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#60A5FA"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Web Scraping</text>
+        </g>
+    </g>
+    <g transform="translate(608, 171)">
+      <rect x="0.75" y="0.75" width="590.5" height="153.5" rx="15" fill="#10192D" stroke="#1E3050" stroke-width="1.2"/>
+      <rect x="24" y="21" width="24" height="22" rx="6" fill="rgba(245,158,11,0.14)" stroke="rgba(251,191,36,0.36)" stroke-width="1"/>
+      <text x="36" y="35.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FBBF24">04</text>
+      <text x="58" y="36" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2" fill="#F8FAFC">ENGENHARIA &amp; QUALIDADE</text>
+      <line x1="24" y1="51" x2="568" y2="51" stroke="#1E3050" stroke-width="1" opacity="0.65"/>
+      
+        <g transform="translate(24, 62)">
+          <rect width="120" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Git &amp; GitHub</text>
+        </g>
+        <g transform="translate(154, 62)">
+          <rect width="128" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">TDD &amp; Pytest</text>
+        </g>
+        <g transform="translate(292, 62)">
+          <rect width="139" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">GitHub Actions</text>
+        </g>
+        <g transform="translate(441, 62)">
+          <rect width="86" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">MkDocs</text>
+        </g>
+        <g transform="translate(24, 100)">
+          <rect width="72" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Linux</text>
+        </g>
+        <g transform="translate(106, 100)">
+          <rect width="133" height="30" rx="8" fill="#15233E" stroke="#233860" stroke-width="1"/>
+          <circle cx="13" cy="15" r="2.8" fill="#FBBF24"/>
+          <text x="23" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500" fill="#F8FAFC">Acessibilidade</text>
+        </g>
+    </g>
+</svg>

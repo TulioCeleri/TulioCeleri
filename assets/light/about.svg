@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="194" viewBox="0 0 1200 194" role="img" aria-label="Sobre Túlio Celeri">
+  <rect x="0.75" y="0.75" width="1198.5" height="192.5" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <!-- Left accent rail -->
+  <rect x="0.75" y="24" width="3.5" height="146" rx="1.75" fill="#2563EB"/>
+  <!-- Section micro-label -->
+  <text x="36" y="40" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#D97706">PERFIL // SOBRE MIM</text>
+  <!-- Bio paragraphs -->
+  <text x="36" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.8" fill="#475569">Sou Túlio Augusto Celeri, natural de Brasília e estudante de Engenharia de Software</text>
+  <text x="36" y="101" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.8" fill="#475569">na Universidade de Brasília (UnB). Atuo na interseção entre desenvolvimento Full-Stack</text>
+  <text x="36" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.8" fill="#475569">e Engenharia de IA — combinando TypeScript, React/Next.js e Python para construir</text>
+  <text x="36" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.8" fill="#475569">aplicações web modernas, agentes com LLMs/RAG e pipelines de análise de dados.</text>
+  <!-- Vertical architectural separator -->
+  <line x1="772" y1="24" x2="772" y2="170" stroke="#CBD5E1" stroke-width="1"/>
+  <!-- Spec sheet right panel -->
+  
+      <text x="802" y="50" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#64748B">BASE</text>
+      <text x="1168" y="50" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Brasília, DF · Brasil</text>
+      <line x1="802" y1="63" x2="1168" y2="63" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+      <text x="802" y="86" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#64748B">FORMAÇÃO</text>
+      <text x="1168" y="86" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Eng. de Software · UnB</text>
+      <line x1="802" y1="99" x2="1168" y2="99" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+      <text x="802" y="122" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#64748B">ATUAÇÃO</text>
+      <text x="1168" y="122" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Full-Stack &amp; Eng. de IA</text>
+      <line x1="802" y1="135" x2="1168" y2="135" stroke="#CBD5E1" stroke-width="1" opacity="0.7"/>
+      <text x="802" y="158" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#64748B">FOCO ATUAL</text>
+      <text x="1168" y="158" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">LLMs, RAG &amp; Web Apps</text>
+      
+</svg>

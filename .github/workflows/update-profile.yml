@@ -1,0 +1,39 @@
+name: Atualizar estatísticas do perfil
+
+on:
+  schedule:
+    # Roda diariamente às 09:00 UTC (06:00 em Brasília)
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Buscar contribuições e regenerar SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build-profile.mjs --fetch
+
+      - name: Commitar atualizações se houver mudanças
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json assets/
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração detectada."
+          else
+            git commit -m "chore: atualizar estatísticas e SVGs do perfil"
+            git push
+          fi
