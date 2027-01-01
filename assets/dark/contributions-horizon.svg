@@ -1268,72 +1268,72 @@
       }
       .sp-63 { animation: sp63 18s ease-out infinite; }
       
-      @keyframes mb1 {
+      @keyframes mb0 {
         0%, 1.50% { transform: scaleY(0.14); opacity: 0.25; }
         4.80%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-1 { animation: mb1 18s ease-out infinite; }
-      @keyframes mb2 {
+      .mb-0 { animation: mb0 18s ease-out infinite; }
+      @keyframes mb1 {
         0%, 7.46% { transform: scaleY(0.14); opacity: 0.25; }
         10.86%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-2 { animation: mb2 18s ease-out infinite; }
-      @keyframes mb3 {
+      .mb-1 { animation: mb1 18s ease-out infinite; }
+      @keyframes mb2 {
         0%, 5.57% { transform: scaleY(0.14); opacity: 0.25; }
         15.09%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-3 { animation: mb3 18s ease-out infinite; }
-      @keyframes mb4 {
+      .mb-2 { animation: mb2 18s ease-out infinite; }
+      @keyframes mb3 {
         0%, 14.26% { transform: scaleY(0.14); opacity: 0.25; }
         25.85%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-4 { animation: mb4 18s ease-out infinite; }
-      @keyframes mb5 {
+      .mb-3 { animation: mb3 18s ease-out infinite; }
+      @keyframes mb4 {
         0%, 25.03% { transform: scaleY(0.14); opacity: 0.25; }
         33.25%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-5 { animation: mb5 18s ease-out infinite; }
-      @keyframes mb6 {
+      .mb-4 { animation: mb4 18s ease-out infinite; }
+      @keyframes mb5 {
         0%, 34.01% { transform: scaleY(0.14); opacity: 0.25; }
         38.81%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-6 { animation: mb6 18s ease-out infinite; }
-      @keyframes mb7 {
+      .mb-5 { animation: mb5 18s ease-out infinite; }
+      @keyframes mb6 {
         0%, 40.25% { transform: scaleY(0.14); opacity: 0.25; }
         43.65%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-7 { animation: mb7 18s ease-out infinite; }
-      @keyframes mb8 {
+      .mb-6 { animation: mb6 18s ease-out infinite; }
+      @keyframes mb7 {
         0%, 41.82% { transform: scaleY(0.14); opacity: 0.25; }
         50.02%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-8 { animation: mb8 18s ease-out infinite; }
-      @keyframes mb9 {
+      .mb-7 { animation: mb7 18s ease-out infinite; }
+      @keyframes mb8 {
         0%, 44.23% { transform: scaleY(0.14); opacity: 0.25; }
         61.36%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-9 { animation: mb9 18s ease-out infinite; }
-      @keyframes mb10 {
+      .mb-8 { animation: mb8 18s ease-out infinite; }
+      @keyframes mb9 {
         0%, 60.79% { transform: scaleY(0.14); opacity: 0.25; }
         75.00%, 91% { transform: scaleY(1); opacity: 0.94; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-10 { animation: mb10 18s ease-out infinite; }
-      @keyframes mb11 {
+      .mb-9 { animation: mb9 18s ease-out infinite; }
+      @keyframes mb10 {
         0%, 73.94% { transform: scaleY(0.14); opacity: 0.25; }
         85.20%, 91% { transform: scaleY(1); opacity: 0.74; }
         96.5%, 100% { transform: scaleY(0.14); opacity: 0.25; }
       }
-      .mb-11 { animation: mb11 18s ease-out infinite; }
+      .mb-10 { animation: mb10 18s ease-out infinite; }
     </style>
   </defs>
 
@@ -1715,6 +1715,7 @@
     <rect x="1140" y="94" width="16" height="12" rx="2.8" fill="#16223C" opacity="0.72"/>
     <rect x="1140" y="110" width="16" height="12" rx="2.8" fill="#16223C" opacity="0.72"/>
     <rect x="1140" y="126" width="16" height="12" rx="2.8" fill="#16223C" opacity="0.72"/>
+    <rect x="1140" y="142" width="16" height="12" rx="2.8" fill="#16223C" opacity="0.72"/>
   </g>
 
   <!-- 2. Layered smooth Bezier comet tail fading behind the AI Probe -->
@@ -1902,67 +1903,67 @@
   <!-- 6. 12-Month Skyline Bars rising as commits are harvested -->
   <line x1="48" y1="270" x2="1152" y2="270" stroke="#2B4470" stroke-width="1"/>
   
-      <rect x="68" y="266" width="52" height="4" rx="3" fill="#1E3050" opacity="0.30"/>
-      <text x="94" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">JAN</text>
+      <g transform="translate(68,270)">
+        <rect x="0" y="-4" width="52" height="4" rx="3" fill="#60A5FA" class="mb-0"/>
+      </g>
+      <text x="94" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">FEV</text>
+      <text x="94" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">1d</text>
       <g transform="translate(160,270)">
         <rect x="0" y="-4" width="52" height="4" rx="3" fill="#60A5FA" class="mb-1"/>
       </g>
-      <text x="186" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">FEV</text>
+      <text x="186" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">MAR</text>
       <text x="186" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">1d</text>
       <g transform="translate(252,270)">
-        <rect x="0" y="-4" width="52" height="4" rx="3" fill="#60A5FA" class="mb-2"/>
+        <rect x="0" y="-10" width="52" height="10" rx="3" fill="#60A5FA" class="mb-2"/>
       </g>
-      <text x="278" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">MAR</text>
-      <text x="278" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">1d</text>
+      <text x="278" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">ABR</text>
+      <text x="278" y="255" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">6d</text>
       <g transform="translate(344,270)">
-        <rect x="0" y="-10" width="52" height="10" rx="3" fill="#60A5FA" class="mb-3"/>
+        <rect x="0" y="-16" width="52" height="16" rx="3" fill="#60A5FA" class="mb-3"/>
       </g>
-      <text x="370" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">ABR</text>
-      <text x="370" y="255" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">6d</text>
+      <text x="370" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">MAI</text>
+      <text x="370" y="249" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">9d</text>
       <g transform="translate(436,270)">
-        <rect x="0" y="-16" width="52" height="16" rx="3" fill="#60A5FA" class="mb-4"/>
+        <rect x="0" y="-12" width="52" height="12" rx="3" fill="#60A5FA" class="mb-4"/>
       </g>
-      <text x="462" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">MAI</text>
-      <text x="462" y="249" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">9d</text>
+      <text x="462" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">JUN</text>
+      <text x="462" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">6d</text>
       <g transform="translate(528,270)">
-        <rect x="0" y="-12" width="52" height="12" rx="3" fill="#60A5FA" class="mb-5"/>
+        <rect x="0" y="-4" width="52" height="4" rx="3" fill="#60A5FA" class="mb-5"/>
       </g>
-      <text x="554" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">JUN</text>
-      <text x="554" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">6d</text>
+      <text x="554" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">JUL</text>
+      <text x="554" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">2d</text>
       <g transform="translate(620,270)">
         <rect x="0" y="-4" width="52" height="4" rx="3" fill="#60A5FA" class="mb-6"/>
       </g>
-      <text x="646" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">JUL</text>
-      <text x="646" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">2d</text>
+      <text x="646" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">AGO</text>
+      <text x="646" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">1d</text>
       <g transform="translate(712,270)">
-        <rect x="0" y="-4" width="52" height="4" rx="3" fill="#60A5FA" class="mb-7"/>
+        <rect x="0" y="-12" width="52" height="12" rx="3" fill="#60A5FA" class="mb-7"/>
       </g>
-      <text x="738" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">AGO</text>
-      <text x="738" y="261" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">1d</text>
+      <text x="738" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">SET</text>
+      <text x="738" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">6d</text>
       <g transform="translate(804,270)">
-        <rect x="0" y="-12" width="52" height="12" rx="3" fill="#60A5FA" class="mb-8"/>
+        <rect x="0" y="-33" width="52" height="33" rx="3" fill="#60A5FA" class="mb-8"/>
       </g>
-      <text x="830" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">SET</text>
-      <text x="830" y="253" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">6d</text>
+      <text x="830" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">OUT</text>
+      <text x="830" y="232" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">16d</text>
       <g transform="translate(896,270)">
-        <rect x="0" y="-33" width="52" height="33" rx="3" fill="#60A5FA" class="mb-9"/>
+        <rect x="0" y="-54" width="52" height="54" rx="3" fill="#FBBF24" class="mb-9"/>
       </g>
-      <text x="922" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">OUT</text>
-      <text x="922" y="232" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">16d</text>
+      <text x="922" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#FBBF24">NOV</text>
+      <text x="922" y="211" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#FBBF24">15d</text>
       <g transform="translate(988,270)">
-        <rect x="0" y="-54" width="52" height="54" rx="3" fill="#FBBF24" class="mb-10"/>
+        <rect x="0" y="-38" width="52" height="38" rx="3" fill="#60A5FA" class="mb-10"/>
       </g>
-      <text x="1014" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#FBBF24">NOV</text>
-      <text x="1014" y="211" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#FBBF24">15d</text>
-      <g transform="translate(1080,270)">
-        <rect x="0" y="-38" width="52" height="38" rx="3" fill="#60A5FA" class="mb-11"/>
-      </g>
-      <text x="1106" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">DEZ</text>
-      <text x="1106" y="227" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">11d</text>
-  <path d="M 94 266 L 186 266 L 278 266 L 370 260 L 462 254 L 554 258 L 646 266 L 738 266 L 830 258 L 922 237 L 1014 216 L 1106 232" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4" opacity="0.38"/>
+      <text x="1014" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">DEZ</text>
+      <text x="1014" y="227" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#64748B">11d</text>
+      <rect x="1080" y="266" width="52" height="4" rx="3" fill="#1E3050" opacity="0.30"/>
+      <text x="1106" y="286" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">JAN</text>
+  <path d="M 94 266 L 186 266 L 278 260 L 370 254 L 462 258 L 554 266 L 646 266 L 738 258 L 830 237 L 922 216 L 1014 232 L 1106 266" fill="none" stroke="#FBBF24" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4" opacity="0.38"/>
 
   <!-- Bottom metadata & legend -->
-  <text x="48" y="301" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">DADOS REAIS DO GITHUB  ·  ATUALIZADO EM 2026-12-31</text>
+  <text x="48" y="301" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">DADOS REAIS DO GITHUB  ·  ATUALIZADO EM 2027-01-01</text>
   <text x="1024" y="301" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">Menos</text>
   <rect x="1030" y="292" width="11" height="11" rx="2.5" fill="#16223C"/><rect x="1046" y="292" width="11" height="11" rx="2.5" fill="#1E40AF"/><rect x="1062" y="292" width="11" height="11" rx="2.5" fill="#2563EB"/><rect x="1078" y="292" width="11" height="11" rx="2.5" fill="#60A5FA"/><rect x="1094" y="292" width="11" height="11" rx="2.5" fill="#F59E0B"/>
   <text x="1116" y="301" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#64748B">Mais</text>
